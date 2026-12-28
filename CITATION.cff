@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original datasets when using the analysis."
+title: "Analysis code for finite-time discrimination of continuous and intermittent feedback from human postural sway"
+type: software
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/seefreewind/postural-feedback-discrimination"
+authors:
+  - family-names: "Zhang"
+    given-names: "Yu"
+    affiliation: "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+  - family-names: "Zha"
+    given-names: "Yi"
+    affiliation: "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+  - family-names: "Lin"
+    given-names: "Da"
+    affiliation: "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+  - family-names: "Zhuang"
+    given-names: "Jinfei"
+    affiliation: "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"

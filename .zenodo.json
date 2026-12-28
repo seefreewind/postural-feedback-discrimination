@@ -1,0 +1,30 @@
+{
+  "title": "Analysis code for finite-time discrimination of continuous and intermittent feedback from human postural sway",
+  "upload_type": "software",
+  "description": "C++ and Python software for simulating delayed postural feedback, evaluating finite-time discrimination and testing repeated-trial predictions in two public balance datasets. Includes the original and corrected sampling designs, nested validation and sensitivity analyses. No participant records are included.",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zha, Yi",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Lin, Da",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Zhuang, Jinfei",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    }
+  ],
+  "keywords": [
+    "postural sway",
+    "intermittent feedback",
+    "model discrimination",
+    "stochastic delay equations"
+  ]
+}
